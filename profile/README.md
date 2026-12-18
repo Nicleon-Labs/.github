@@ -2,7 +2,7 @@
 
 **AI and systems that think and work.**
 
-Nicleon Labs is an AI and software company in Kigali, Rwanda.
+Nicleon Labs is an AI and software venture in Kigali, Rwanda.
 
 <table>
   <tr>
